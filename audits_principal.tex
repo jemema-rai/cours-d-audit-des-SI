@@ -1,0 +1,120 @@
+\documentclass[12pt,a4paper]{report}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[french]{babel}
+\usepackage{enumerate}
+\usepackage{enumitem}
+\usepackage{longtable}
+\usepackage[most]{tcolorbox}
+\usepackage{csquotes}
+\usepackage{amsmath}
+\usepackage{amsfonts}
+\usepackage{pifont}
+\usepackage{amssymb}
+\usepackage{doi}
+\usepackage{hyperref}
+
+
+\let\toprule\relax
+\let\midrule\relax
+\let\bottomrule\relax
+\let\rowcolor\relax
+\let\columncolor\relax
+
+\usepackage{float}
+\usepackage{array}             
+\usepackage[table,xcdraw]{xcolor} 
+\usepackage{booktabs}
+\usepackage[margin=2.5cm]{geometry}
+
+
+\makeatletter
+\def\columncolor#1{\@ifnextchar[{\@columncolor[#1]}{\@columncolor[#1]}}
+\makeatother
+\definecolor{CouleurAccent}{RGB}{0, 102, 204}
+\definecolor{CouleurPrimaire}{RGB}{0, 51, 102} 
+\definecolor{CouleurAccent}{RGB}{0, 102, 204}
+\definecolor{CouleurPrimaire}{RGB}{0, 51, 102}
+\definecolor{CouleurBordInfo}{RGB}{0, 153, 204}   
+\definecolor{CouleurBordObjectifs}{RGB}{0, 153, 0}
+\definecolor{CouleurBordExemple}{RGB}{153, 153, 153}
+\definecolor{chaptercolor}{RGB}{0, 51, 102}
+\definecolor{enspblue}{RGB}{0, 102, 204}
+\definecolor{enspgreen}{RGB}{0, 153, 0}
+\definecolor{navyblue}{RGB}{0, 0, 128}
+\definecolor{enspred}{RGB}{204, 0, 0}
+\definecolor{CouleurSecondaire}{RGB}{240, 240, 240}
+\definecolor{CouleurDef}{RGB}{0,51, 102}
+\definecolor{CouleurBordDef}{RGB}{0,51,102}
+\definecolor{CouleurLizbiz}{RGB}{0,51, 102}
+\definecolor{CouleurBordLizbiz}{RGB}{0,51, 102}
+\definecolor{CouleurAlerte}{RGB}{204,0,0}
+\definecolor{CouleurBordAlerte}{RGB}{204,0,0}
+
+
+\newcommand{\termecle}[1]{\textit{#1}}
+\newcommand{\sigle}[1]{\textbf{#1}}
+\newcommand{\auteurcours}{\textbf{Audit des SI}}
+\newcommand{\institutionprimaire}{\textit{Votre Institution}}
+\newcommand{\anneescolaire}{2025-2026}
+\newcommand{\norme}[1]{\textbf{\textsf{#1}}}
+
+\newenvironment{boxobjectifs}
+  {\list{}{\leftmargin=1em}\item\textbf{Objectifs :}\\}
+  {\endlist}
+\newenvironment{boxinfo}
+  {\list{}{\leftmargin=1em}\item\textbf{Info :}\\}
+  {\endlist}
+\newenvironment{boxlizbiz}
+  {\list{}{\leftmargin=1em}\item\textbf{lizbiz :}\\}
+  {\endlist}
+\newenvironment{boxalert}
+  {\list{}{\leftmargin=1em}\item\textbf{\color{red}Alerte :}\\\small\itshape}
+  {\endlist}
+\newenvironment{boxdef}
+  {\list{}{\leftmargin=1em}\item\textbf{Définition :}\\\small}
+  {\endlist}
+\newenvironment{boxexo}
+  {\list{}{\leftmargin=1em}\item\textbf{Exercice :}\\\small}
+  {\endlist}
+\newenvironment{boiteTheoreme}
+  {\list{}{\leftmargin=1em}\item\textbf{Théorème / Formule :}\\\small\itshape}
+  {\endlist}
+\newenvironment{boxresume}
+  {\list{}{\leftmargin=1em}\item\textbf{Résumé du chapitre :}\\\small\sffamily}
+  {\endlist}
+\newenvironment{boiteRemarque}
+  {\list{}{\leftmargin=1em}\item\textbf{Remarque :}\\\small}
+  {\endlist}
+\newenvironment{boiteAttention} {\list{}{\leftmargin=1em}\item\textbf{\color{red}Attention :}\\\small}{\endlist}
+
+\newenvironment{boxattention}{\list{}{\leftmargin=1em}\item\textbf{\color{red}Attention :}\\\small}{\endlist}
+\newenvironment{boxconclusion}{\list{}{\leftmargin=1em}\item\textbf{En résumé :}\\\small}{\endlist}
+\newenvironment{boxmethode}{\list{}{\leftmargin=1em}\item\textbf{Méthode :}\\\small}{\endlist}
+
+\title{Rapport d'Audit SI}
+\usepackage{tikz}
+\usetikzlibrary{arrows, positioning, shapes.geometric,arrows.meta}
+\usepackage{tikz}
+\usetikzlibrary{arrows, positioning, shapes.geometric}
+\begin{document}
+\maketitle
+
+\input{0_Introduction.tex}
+\input{01_cas_lizbiz.tex}
+\input{02_fondamentaux.tex}
+\input{03_demarche.tex}
+\input{04_referentiels.tex}
+\input{05_theorie_information_shannon.tex}
+\input{05_types_audits.tex}
+\input{06_outil_aide_audit.tex}
+\input{06b_decomposition_types_audit.tex}
+\input{07_sujets_connexes.tex}
+\input{08_evaluation_finale.tex}
+\input{Apropos_Auteur.tex}
+\input{lab1_application.tex}
+\input{lab2_infrastructure.tex}
+\input{00_Conclusion.tex}
+
+\end{document}
